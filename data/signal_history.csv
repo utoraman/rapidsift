@@ -4290,3 +4290,16 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-11-17,NKE,sector_drop,buy,"Sector-adjusted drop -5.41% (stock -6.30%, XLY -0.89%)",35.85,35.54,win,pending,5.01,-7.46,7,
 2026-11-17,NKE,confluence,buy,"Confluence (3 strong signals): gap_and_go, adjusted_drop, sector_drop",35.85,35.54,win,pending,5.01,-7.46,7,
 2026-11-16,TME,volume_spike,buy,Volume spike 2.0x (dip in uptrend),8.88,9.59,win,pending,5.32,-7.72,8,
+2026-11-23,NTLA,gap_and_go,buy,Gap up +6.8% on 1.9x volume,10.15,10.08,win,pending,4.17,-4.61,4,
+2026-11-23,COP,adjusted_drop,buy,"Market-adjusted drop -7.60% (stock -2.89%, market +4.71%)",132.19,132.75,win,pending,4.32,-0.26,4,
+2026-11-23,AVGO,sector_drop,buy,"Sector-adjusted drop -5.97% (stock +3.00%, XLK +8.97%)",313.55,301.29,win,pending,7.64,-7.73,4,
+2026-11-19,PANW,macd,buy,MACD bullish crossover (above SMA20),361.73,359.04,win,win,12.51,-6.07,6,6
+2026-11-19,PANW,gap_and_go,buy,Gap up +4.7% on 2.8x volume,361.73,359.04,win,win,12.51,-6.07,6,6
+2026-11-16,INTC,adjusted_drop,buy,"Market-adjusted drop -5.11% (stock -7.02%, market -1.91%)",55.47,55.17,win,pending,7.3,-10.89,3,
+2026-11-16,DNN,adjusted_drop,buy,"Market-adjusted drop -5.37% (stock -7.28%, market -1.91%)",1.91,1.93,win,pending,3.11,-15.54,9,
+2026-11-16,BE,adjusted_drop,buy,"Market-adjusted drop -5.75% (stock -7.66%, market -1.91%)",177.28,181.0,win,pending,6.31,-24.38,9,
+2026-11-16,ARM,adjusted_drop,buy,"Market-adjusted drop -6.21% (stock -8.12%, market -1.91%)",175.05,178.55,win,pending,-4.05,-19.6,2,
+2026-11-13,PLUG,sector_drop,buy,"Sector-adjusted drop -11.01% (stock -10.48%, XLU +0.52%)",1.11,1.1,win,pending,-0.91,-24.55,9,
+2026-11-13,HUT,adjusted_drop,buy,"Market-adjusted drop -6.74% (stock -7.11%, market -0.36%)",57.57,54.01,win,win,4.33,-19.89,2,4
+2026-11-13,CSCO,adjusted_drop,buy,"Market-adjusted drop -5.88% (stock -6.24%, market -0.36%)",95.64,94.49,win,pending,3.85,-4.76,4,
+2026-11-13,BE,sector_drop,buy,"Sector-adjusted drop -5.45% (stock -4.92%, XLU +0.52%)",191.99,176.6,win,win,8.96,-22.49,4,10
