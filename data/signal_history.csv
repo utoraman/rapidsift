@@ -4303,3 +4303,11 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-11-13,HUT,adjusted_drop,buy,"Market-adjusted drop -6.74% (stock -7.11%, market -0.36%)",57.57,54.01,win,win,4.33,-19.89,2,4
 2026-11-13,CSCO,adjusted_drop,buy,"Market-adjusted drop -5.88% (stock -6.24%, market -0.36%)",95.64,94.49,win,pending,3.85,-4.76,4,
 2026-11-13,BE,sector_drop,buy,"Sector-adjusted drop -5.45% (stock -4.92%, XLU +0.52%)",191.99,176.6,win,win,8.96,-22.49,4,10
+2026-11-30,BE,macd,buy,MACD bullish crossover (above SMA20),192.42,211.07,win,win,7.65,-1.13,1,1
+2026-11-23,EOG,adjusted_drop,buy,"Market-adjusted drop -6.90% (stock -2.19%, market +4.71%)",145.34,146.46,win,pending,4.23,-0.65,5,
+2026-11-23,CVX,adjusted_drop,buy,"Market-adjusted drop -5.76% (stock -1.06%, market +4.71%)",206.17,207.04,win,pending,3.17,-0.42,5,
+2026-11-20,AVGO,adjusted_drop,buy,"Market-adjusted drop -8.54% (stock -12.19%, market -3.64%)",304.41,320.86,win,pending,6.54,-13.36,6,
+2026-11-17,TEAM,sector_drop,buy,"Sector-adjusted drop -5.07% (stock -5.98%, XLK -0.91%)",140.98,139.35,win,pending,4.87,-5.96,7,
+2026-11-16,HOOD,adjusted_drop,buy,"Market-adjusted drop -5.54% (stock -7.45%, market -1.91%)",72.06,71.71,win,pending,2.95,-14.58,10,
+2026-11-13,RGTI,adjusted_drop,buy,"Market-adjusted drop -6.51% (stock -6.87%, market -0.36%)",9.62,9.22,win,pending,7.59,-25.49,11,
+2026-11-13,BBAI,adjusted_drop,buy,"Market-adjusted drop -7.37% (stock -7.73%, market -0.36%)",1.91,1.86,win,win,10.22,-23.12,11,11
