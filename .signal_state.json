@@ -1,18 +1,24 @@
 {
   "last_signals": [
-    "AMZN_macd_2026-12-02",
-    "NIO_macd_2026-12-02",
-    "PFE_macd_2026-12-02",
-    "NCLH_macd_2026-12-02",
-    "XOM_macd_2026-12-02",
-    "CORZ_macd_2026-12-02",
-    "CSX_macd_2026-12-02",
-    "CELH_macd_2026-12-02",
-    "SBUX_macd_2026-12-02",
-    "V_macd_2026-12-02",
-    "O_macd_2026-12-02",
-    "EOG_macd_2026-12-02"
+    "F_macd_2026-12-03",
+    "AMD_macd_2026-12-03",
+    "PATH_macd_2026-12-03",
+    "IONQ_volume_spike_2026-12-03",
+    "IONQ_gap_and_go_2026-12-03",
+    "MSTR_gap_and_go_2026-12-03",
+    "CRM_macd_2026-12-03",
+    "CELH_macd_2026-12-03",
+    "SBUX_macd_2026-12-03",
+    "TXN_macd_2026-12-03",
+    "O_macd_2026-12-03",
+    "AI_macd_2026-12-03",
+    "AI_gap_and_go_2026-12-03",
+    "APP_macd_2026-12-03",
+    "MGM_macd_2026-12-03",
+    "DXCM_macd_2026-12-03",
+    "DXCM_gap_and_go_2026-12-03",
+    "WOLF_macd_2026-12-03"
   ],
-  "last_run": "2026-12-02T16:17:23.362950",
-  "last_brief_date": "2026-12-02"
+  "last_run": "2026-12-03T16:05:52.420754",
+  "last_brief_date": "2026-12-03"
 }
