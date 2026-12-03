@@ -4348,3 +4348,6 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-11-16,MRVL,adjusted_drop,buy,"Market-adjusted drop -5.36% (stock -7.27%, market -1.91%)",145.36,150.2,win,win,10.2,-21.57,12,12
 2026-11-16,AI,adjusted_drop,buy,"Market-adjusted drop -7.73% (stock -9.64%, market -1.91%)",10.68,10.5,win,pending,-23.24,-25.48,11,
 2026-11-13,TSLA,macd,buy,MACD bullish crossover (above SMA20),390.22,387.0,win,win,10.27,-11.03,10,12
+2026-12-01,ACN,adjusted_drop,buy,"Market-adjusted drop -5.32% (stock -4.49%, market +0.84%)",227.66,232.0,win,pending,5.63,-0.86,2,
+2026-12-01,ACN,sector_drop,buy,"Sector-adjusted drop -6.76% (stock -4.49%, XLK +2.28%)",227.66,232.0,win,pending,5.63,-0.86,2,
+2026-12-01,ACN,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",227.66,232.0,win,pending,5.63,-0.86,2,
