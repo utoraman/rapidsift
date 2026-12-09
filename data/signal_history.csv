@@ -4427,3 +4427,23 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-01,CELH,rel_strength,buy,"New 20-day high (+2.3% above prev, 1.8x vol)",32.61,33.32,win,pending,7.11,-9.36,4,
 2026-11-30,BMY,macd,buy,MACD bullish crossover (above SMA20),62.15,62.07,win,pending,4.22,-1.01,5,
 2026-11-25,DIS,rel_strength,buy,"New 20-day high (+2.4% above prev, 1.6x vol)",125.6,125.45,win,pending,5.97,0,7,
+2026-12-07,RBLX,volume_spike,buy,Volume spike 2.7x (dip in uptrend),64.5,65.04,win,pending,5.21,-1.13,1,
+2026-12-07,RBLX,gap_and_go,buy,Gap up +10.5% on 2.7x volume,64.5,65.04,win,pending,5.21,-1.13,1,
+2026-12-07,RBLX,rel_strength,buy,"New 20-day high (+12.3% above prev, 2.7x vol)",64.5,65.04,win,pending,5.21,-1.13,1,
+2026-12-07,RBLX,confluence,buy,"Confluence (2 strong signals): gap_and_go, rel_strength",64.5,65.04,win,pending,5.21,-1.13,1,
+2026-12-03,APP,adjusted_drop,buy,"Market-adjusted drop -5.14% (stock -5.10%, market +0.04%)",400.83,398.0,win,pending,8.89,-5.03,3,
+2026-12-03,APP,sector_drop,buy,"Sector-adjusted drop -6.94% (stock -5.10%, XLK +1.84%)",400.83,398.0,win,pending,8.89,-5.03,3,
+2026-12-03,APP,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",400.83,398.0,win,pending,8.89,-5.03,3,
+2026-11-27,PINS,macd,buy,MACD bullish crossover (above SMA20),20.32,20.17,win,win,0.1,-1.86,2,4
+2026-11-25,CPNG,macd,buy,MACD bullish crossover (above SMA20),16.09,16.25,win,pending,6.86,-1.79,8,
+2026-11-23,XOM,adjusted_drop,buy,"Market-adjusted drop -6.64% (stock -1.93%, market +4.71%)",156.9,157.42,win,pending,3.38,-0.37,5,
+2026-11-23,WDAY,sector_drop,buy,"Sector-adjusted drop -8.08% (stock +0.89%, XLK +8.97%)",176.08,174.89,win,pending,0.86,-5.08,1,
+2026-11-23,PANW,sector_drop,buy,"Sector-adjusted drop -6.03% (stock +2.94%, XLK +8.97%)",353.43,349.0,win,win,34.99,-3.37,3,4
+2026-11-23,OXY,adjusted_drop,buy,"Market-adjusted drop -6.93% (stock -2.23%, market +4.71%)",52.7,52.97,win,pending,2.74,-0.51,5,
+2026-11-23,IBM,sector_drop,buy,"Sector-adjusted drop -5.16% (stock +3.81%, XLK +8.97%)",233.0,232.56,win,win,23.06,-0.41,2,7
+2026-11-23,FIS,sector_drop,buy,"Sector-adjusted drop -5.49% (stock +3.48%, XLK +8.97%)",26.73,26.73,win,pending,-5.76,-7.78,3,
+2026-11-23,ET,adjusted_drop,buy,"Market-adjusted drop -5.89% (stock -1.18%, market +4.71%)",18.39,18.4,win,pending,3.53,-0.38,5,
+2026-11-23,EPD,adjusted_drop,buy,"Market-adjusted drop -5.21% (stock -0.50%, market +4.71%)",35.65,35.65,win,pending,4.77,-0.5,5,
+2026-11-23,DVN,adjusted_drop,buy,"Market-adjusted drop -6.13% (stock -1.42%, market +4.71%)",40.95,41.1,win,win,5.55,-0.8,3,6
+2026-11-23,CVS,adjusted_drop,buy,"Market-adjusted drop -6.18% (stock -1.47%, market +4.71%)",79.65,79.45,win,pending,4.86,-0.11,4,
+2026-11-23,ADBE,sector_drop,buy,"Sector-adjusted drop -6.09% (stock +2.88%, XLK +8.97%)",223.98,222.87,win,pending,-1.03,-4.26,2,
