@@ -4494,3 +4494,7 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-11-24,AMD,adjusted_drop,buy,"Market-adjusted drop -8.38% (stock -8.86%, market -0.49%)",413.27,382.89,win,win,14.35,-3.26,1,2
 2026-11-24,AMD,sector_drop,buy,"Sector-adjusted drop -5.61% (stock -8.86%, XLK -3.26%)",413.27,382.89,win,win,14.35,-3.26,1,2
 2026-11-24,AMD,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",413.27,382.89,win,win,14.35,-3.26,1,2
+2026-12-08,EVGO,adjusted_drop,buy,"Market-adjusted drop -6.70% (stock -6.25%, market +0.45%)",1.35,1.33,win,pending,1.88,-1.5,2,
+2026-12-04,AVGO,adjusted_drop,buy,"Market-adjusted drop -6.32% (stock -7.82%, market -1.50%)",317.18,306.63,win,win,5.23,-1.92,4,4
+2026-12-01,U,macd,buy,MACD bullish crossover (above SMA20),53.61,53.5,win,pending,-1.89,-9.33,7,
+2026-11-27,IBM,macd,buy,MACD bullish crossover (above SMA20),248.08,247.0,win,win,12.7,-1.39,4,4
