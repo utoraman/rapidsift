@@ -4513,3 +4513,6 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-01,IQ,adjusted_drop,buy,"Market-adjusted drop -10.14% (stock -9.31%, market +0.84%)",0.46,0.47,win,win,11.58,-15.37,1,7
 2026-12-01,IQ,sector_drop,buy,"Sector-adjusted drop -10.80% (stock -9.31%, XLC +1.49%)",0.46,0.47,win,win,11.58,-15.37,1,7
 2026-12-01,IQ,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",0.46,0.47,win,win,11.58,-15.37,1,7
+2026-12-02,XPEV,adjusted_drop,buy,"Market-adjusted drop -5.42% (stock -5.45%, market -0.03%)",8.33,8.21,win,win,4.99,-4.38,6,8
+2026-12-02,XPEV,sector_drop,buy,"Sector-adjusted drop -5.41% (stock -5.45%, XLY -0.04%)",8.33,8.21,win,win,4.99,-4.38,6,8
+2026-12-02,XPEV,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",8.33,8.21,win,win,4.99,-4.38,6,8
