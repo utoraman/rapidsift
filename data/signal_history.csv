@@ -4523,3 +4523,10 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-07,BE,adjusted_drop,buy,"Market-adjusted drop -8.44% (stock -9.39%, market -0.95%)",195.27,196.96,win,pending,8.65,-13.23,8,
 2026-12-07,BE,sector_drop,buy,"Sector-adjusted drop -8.83% (stock -9.39%, XLU -0.56%)",195.27,196.96,win,pending,8.65,-13.23,8,
 2026-12-03,AMD,macd,buy,MACD bullish crossover (above SMA20),490.43,465.19,win,pending,7.65,-13.44,10,
+2026-12-03,ZM,macd,buy,MACD bullish crossover (above SMA20),90.91,89.97,win,pending,-1.72,-4.71,3,
+2026-12-03,SNOW,adjusted_drop,buy,"Market-adjusted drop -5.11% (stock -5.07%, market +0.04%)",283.61,280.97,win,win,1.45,-6.62,1,5
+2026-12-03,SNOW,sector_drop,buy,"Sector-adjusted drop -6.91% (stock -5.07%, XLK +1.84%)",283.61,280.97,win,win,1.45,-6.62,1,5
+2026-12-03,SNOW,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",283.61,280.97,win,win,1.45,-6.62,1,5
+2026-12-03,COIN,adjusted_drop,buy,"Market-adjusted drop -9.96% (stock -9.92%, market +0.04%)",97.38,95.4,win,win,-2.65,-11.22,4,4
+2026-12-03,COIN,sector_drop,buy,"Sector-adjusted drop -8.85% (stock -9.92%, XLF -1.07%)",97.38,95.4,win,win,-2.65,-11.22,4,4
+2026-12-03,COIN,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",97.38,95.4,win,win,-2.65,-11.22,4,4
