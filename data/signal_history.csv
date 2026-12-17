@@ -4516,3 +4516,10 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-02,XPEV,adjusted_drop,buy,"Market-adjusted drop -5.42% (stock -5.45%, market -0.03%)",8.33,8.21,win,win,4.99,-4.38,6,8
 2026-12-02,XPEV,sector_drop,buy,"Sector-adjusted drop -5.41% (stock -5.45%, XLY -0.04%)",8.33,8.21,win,win,4.99,-4.38,6,8
 2026-12-02,XPEV,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",8.33,8.21,win,win,4.99,-4.38,6,8
+2026-12-16,AMD,macd,buy,MACD bullish crossover (above SMA20),454.45,473.09,win,pending,5.85,-0.24,1,
+2026-12-15,ORCL,macd,buy,MACD bullish crossover (above SMA20),108.32,112.59,win,pending,6.81,-5.31,2,
+2026-12-15,ORCL,gap_and_go,buy,Gap up +4.5% on 3.0x volume,108.32,112.59,win,pending,6.81,-5.31,2,
+2026-12-11,RIOT,sector_drop,buy,"Sector-adjusted drop -5.77% (stock -7.52%, BITO -1.76%)",16.47,16.36,win,win,7.5,-4.31,4,4
+2026-12-07,BE,adjusted_drop,buy,"Market-adjusted drop -8.44% (stock -9.39%, market -0.95%)",195.27,196.96,win,pending,8.65,-13.23,8,
+2026-12-07,BE,sector_drop,buy,"Sector-adjusted drop -8.83% (stock -9.39%, XLU -0.56%)",195.27,196.96,win,pending,8.65,-13.23,8,
+2026-12-03,AMD,macd,buy,MACD bullish crossover (above SMA20),490.43,465.19,win,pending,7.65,-13.44,10,
