@@ -4547,3 +4547,34 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-09,NET,sector_drop,buy,"Sector-adjusted drop -7.85% (stock -7.02%, XLK +0.83%)",349.6,356.0,win,pending,5.82,-14.71,7,
 2026-12-09,NET,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",349.6,356.0,win,pending,5.82,-14.71,7,
 2026-12-09,FTNT,sector_drop,buy,"Sector-adjusted drop -5.57% (stock -4.74%, XLK +0.83%)",175.81,179.23,win,pending,5.65,-7.66,7,
+2026-12-04,WOLF,adjusted_drop,buy,"Market-adjusted drop -5.82% (stock -7.32%, market -1.50%)",20.5,19.5,win,win,55.74,-15.38,7,8
+2026-12-04,WOLF,sector_drop,buy,"Sector-adjusted drop -6.79% (stock -7.32%, XLU -0.54%)",20.5,19.5,win,win,55.74,-15.38,7,8
+2026-12-04,WOLF,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",20.5,19.5,win,win,55.74,-15.38,7,8
+2026-12-04,RDW,adjusted_drop,buy,"Market-adjusted drop -5.04% (stock -6.54%, market -1.50%)",6.86,6.72,win,pending,-0.89,-18.15,3,
+2026-12-04,RDW,sector_drop,buy,"Sector-adjusted drop -5.58% (stock -6.54%, XLI -0.96%)",6.86,6.72,win,pending,-0.89,-18.15,3,
+2026-12-04,RDW,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",6.86,6.72,win,pending,-0.89,-18.15,3,
+2026-12-04,ORCL,adjusted_drop,buy,"Market-adjusted drop -7.94% (stock -9.44%, market -1.50%)",97.52,94.46,win,win,27.62,-2.32,3,7
+2026-12-04,ORCL,sector_drop,buy,"Sector-adjusted drop -5.69% (stock -9.44%, XLK -3.76%)",97.52,94.46,win,win,27.62,-2.32,3,7
+2026-12-04,ORCL,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",97.52,94.46,win,win,27.62,-2.32,3,7
+2026-12-04,OPEN,sector_drop,buy,"Sector-adjusted drop -6.20% (stock -5.13%, XLRE +1.07%)",1.11,1.09,win,pending,6.42,-22.02,3,
+2026-12-04,ON,adjusted_drop,buy,"Market-adjusted drop -5.71% (stock -7.21%, market -1.50%)",66.39,64.7,win,win,10.97,-6.49,9,10
+2026-12-04,NVDA,adjusted_drop,buy,"Market-adjusted drop -6.31% (stock -7.81%, market -1.50%)",138.81,129.68,win,pending,8.9,-8.81,9,
+2026-12-04,MARA,sector_drop,buy,"Sector-adjusted drop -5.60% (stock -12.71%, BITO -7.12%)",5.08,5.0,win,win,0.8,-19.2,3,3
+2026-12-04,LUNR,adjusted_drop,buy,"Market-adjusted drop -5.35% (stock -6.85%, market -1.50%)",10.47,10.19,win,pending,6.18,-20.41,10,
+2026-12-04,LUNR,sector_drop,buy,"Sector-adjusted drop -5.89% (stock -6.85%, XLI -0.96%)",10.47,10.19,win,pending,6.18,-20.41,10,
+2026-12-04,LUNR,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",10.47,10.19,win,pending,6.18,-20.41,10,
+2026-12-04,LRCX,adjusted_drop,buy,"Market-adjusted drop -5.34% (stock -6.85%, market -1.50%)",196.5,190.51,win,pending,3.5,-10.13,9,
+2026-12-04,INTC,adjusted_drop,buy,"Market-adjusted drop -5.71% (stock -7.22%, market -1.50%)",58.51,55.98,win,pending,5.04,-8.4,9,
+2026-12-04,HOOD,sector_drop,buy,"Sector-adjusted drop -5.39% (stock -5.66%, XLF -0.27%)",69.06,67.81,win,win,7.87,-7.23,3,4
+2026-12-04,CORZ,adjusted_drop,buy,"Market-adjusted drop -5.86% (stock -7.36%, market -1.50%)",11.71,11.42,win,pending,4.73,-12.13,4,
+2026-12-04,CLSK,adjusted_drop,buy,"Market-adjusted drop -9.91% (stock -11.41%, market -1.50%)",4.97,4.84,win,win,13.75,-16.24,3,3
+2026-12-04,CLSK,sector_drop,buy,"Sector-adjusted drop -10.87% (stock -11.41%, XLU -0.54%)",4.97,4.84,win,win,13.75,-16.24,3,3
+2026-12-04,CLSK,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",4.97,4.84,win,win,13.75,-16.24,3,3
+2026-12-04,BTBT,adjusted_drop,buy,"Market-adjusted drop -10.94% (stock -12.44%, market -1.50%)",0.57,0.57,win,pending,-0.82,-25.44,1,
+2026-12-04,BTBT,sector_drop,buy,"Sector-adjusted drop -5.33% (stock -12.44%, BITO -7.12%)",0.57,0.57,win,pending,-0.82,-25.44,1,
+2026-12-04,BTBT,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",0.57,0.57,win,pending,-0.82,-25.44,1,
+2026-12-04,ARM,adjusted_drop,buy,"Market-adjusted drop -8.65% (stock -10.15%, market -1.50%)",161.39,154.49,win,win,26.38,-3.75,4,8
+2026-12-04,ARM,sector_drop,buy,"Sector-adjusted drop -6.40% (stock -10.15%, XLK -3.76%)",161.39,154.49,win,win,26.38,-3.75,4,8
+2026-12-04,ARM,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",161.39,154.49,win,win,26.38,-3.75,4,8
+2026-12-04,AMD,adjusted_drop,buy,"Market-adjusted drop -6.51% (stock -8.01%, market -1.50%)",451.14,425.52,win,win,20.52,-5.37,8,9
+2026-12-04,AMAT,adjusted_drop,buy,"Market-adjusted drop -5.03% (stock -6.53%, market -1.50%)",321.6,310.94,win,pending,5.57,-6.75,9,
