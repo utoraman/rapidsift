@@ -4578,3 +4578,23 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-04,ARM,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",161.39,154.49,win,win,26.38,-3.75,4,8
 2026-12-04,AMD,adjusted_drop,buy,"Market-adjusted drop -6.51% (stock -8.01%, market -1.50%)",451.14,425.52,win,win,20.52,-5.37,8,9
 2026-12-04,AMAT,adjusted_drop,buy,"Market-adjusted drop -5.03% (stock -6.53%, market -1.50%)",321.6,310.94,win,pending,5.57,-6.75,9,
+2026-12-18,LCID,rel_strength,buy,"New 20-day high (+1.1% above prev, 1.4x vol)",3.12,3.19,win,pending,-2.22,-2.85,1,
+2026-12-18,GM,macd,buy,MACD bullish crossover (above SMA20),85.1,86.56,win,pending,5.63,-0.21,1,
+2026-12-18,CLF,macd,buy,MACD bullish crossover (above SMA20),11.91,11.91,win,pending,4.95,0,1,
+2026-12-17,ARM,gap_and_go,buy,Gap up +6.5% on 2.2x volume,192.6,186.5,win,pending,5.74,-0.31,2,
+2026-12-16,CMG,adjusted_drop,buy,"Market-adjusted drop -5.52% (stock -4.42%, market +1.10%)",35.46,34.66,win,pending,4.1,-1.56,3,
+2026-12-11,XPEV,macd,buy,MACD bullish crossover (above SMA20),8.91,9.14,win,win,10.28,-6.78,6,6
+2026-12-11,META,rel_strength,buy,"New 20-day high (+2.2% above prev, 1.5x vol)",686.82,687.56,win,pending,5.08,-4.42,6,
+2026-12-11,CPNG,rel_strength,buy,"New 20-day high (+1.8% above prev, 1.4x vol)",17.34,17.43,win,pending,5.91,-1.84,6,
+2026-12-07,MU,adjusted_drop,buy,"Market-adjusted drop -5.78% (stock -6.73%, market -0.95%)",678.12,682.31,win,win,17.25,-3.51,2,3
+2026-12-07,LCID,adjusted_drop,buy,"Market-adjusted drop -13.23% (stock -14.18%, market -0.95%)",2.36,2.36,win,win,32.2,-5.51,2,2
+2026-12-07,IREN,sector_drop,buy,"Sector-adjusted drop -6.19% (stock -8.36%, BITO -2.17%)",13.27,13.31,win,win,1.47,-16.8,2,10
+2026-12-07,DDOG,adjusted_drop,buy,"Market-adjusted drop -5.43% (stock -6.38%, market -0.95%)",174.64,175.0,win,win,16.65,-6.74,1,1
+2026-12-07,BE,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",195.27,196.96,win,win,6.99,-13.23,8,10
+2026-12-04,UUUU,adjusted_drop,buy,"Market-adjusted drop -5.90% (stock -7.40%, market -1.50%)",5.88,5.72,win,win,1.75,-12.76,11,11
+2026-12-04,IREN,adjusted_drop,buy,"Market-adjusted drop -9.66% (stock -11.17%, market -1.50%)",14.48,14.0,win,pending,-3.59,-20.94,11,
+2026-12-04,F,macd,buy,MACD bullish crossover (above SMA20),11.98,11.94,win,pending,4.69,-6.2,11,
+2026-12-04,ASTS,adjusted_drop,buy,"Market-adjusted drop -6.56% (stock -8.06%, market -1.50%)",27.94,27.35,win,win,20.04,-20.5,11,11
+2026-12-03,CLF,adjusted_drop,buy,"Market-adjusted drop -5.34% (stock -5.29%, market +0.04%)",11.45,11.45,win,pending,9.17,-13.71,12,
+2026-12-03,CLF,sector_drop,buy,"Sector-adjusted drop -6.53% (stock -5.29%, XLB +1.24%)",11.45,11.45,win,pending,9.17,-13.71,12,
+2026-12-03,CLF,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",11.45,11.45,win,pending,9.17,-13.71,12,
