@@ -4603,3 +4603,4 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-17,MRNA,gap_and_go,buy,Gap up +18.7% on 4.4x volume,242.05,241.88,win,pending,2.05,-6.44,3,
 2026-12-17,MRNA,rel_strength,buy,"New 20-day high (+4.1% above prev, 4.4x vol)",242.05,241.88,win,pending,2.05,-6.44,3,
 2026-12-17,MRNA,confluence,buy,"Confluence (2 strong signals): gap_and_go, rel_strength",242.05,241.88,win,pending,2.05,-6.44,3,
+2026-12-08,SEDG,adjusted_drop,buy,"Market-adjusted drop -6.15% (stock -5.71%, market +0.45%)",20.16,20.12,win,win,3.78,-9.89,8,9
