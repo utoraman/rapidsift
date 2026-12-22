@@ -4598,3 +4598,8 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-03,CLF,adjusted_drop,buy,"Market-adjusted drop -5.34% (stock -5.29%, market +0.04%)",11.45,11.45,win,pending,9.17,-13.71,12,
 2026-12-03,CLF,sector_drop,buy,"Sector-adjusted drop -6.53% (stock -5.29%, XLB +1.24%)",11.45,11.45,win,pending,9.17,-13.71,12,
 2026-12-03,CLF,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",11.45,11.45,win,pending,9.17,-13.71,12,
+2026-12-18,F,macd,buy,MACD bullish crossover (above SMA20),11.86,11.97,win,pending,4.26,-0.25,2,
+2026-12-17,MRNA,volume_spike,buy,Volume spike 4.4x (dip in uptrend),242.05,241.88,win,pending,2.05,-6.44,3,
+2026-12-17,MRNA,gap_and_go,buy,Gap up +18.7% on 4.4x volume,242.05,241.88,win,pending,2.05,-6.44,3,
+2026-12-17,MRNA,rel_strength,buy,"New 20-day high (+4.1% above prev, 4.4x vol)",242.05,241.88,win,pending,2.05,-6.44,3,
+2026-12-17,MRNA,confluence,buy,"Confluence (2 strong signals): gap_and_go, rel_strength",242.05,241.88,win,pending,2.05,-6.44,3,
