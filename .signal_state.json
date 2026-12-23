@@ -6,6 +6,7 @@
     "HAL_macd_2026-12-23",
     "CVX_macd_2026-12-23",
     "DAL_macd_2026-12-23",
+    "RBLX_gap_and_go_2026-12-23",
     "UUUU_volume_spike_2026-12-23",
     "UUUU_gap_and_go_2026-12-23",
     "UUUU_rel_strength_2026-12-23",
@@ -14,8 +15,9 @@
     "MRNA_macd_2026-12-23",
     "TMUS_macd_2026-12-23",
     "RTX_macd_2026-12-23",
-    "EVGO_macd_2026-12-23"
+    "EVGO_macd_2026-12-23",
+    "SEDG_gap_and_go_2026-12-23"
   ],
-  "last_run": "2026-12-23T20:59:37.642759",
+  "last_run": "2026-12-23T22:01:43.322043",
   "last_brief_date": "2026-12-23"
 }
