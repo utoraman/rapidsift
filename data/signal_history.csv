@@ -4632,3 +4632,4 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-08,LYFT,sector_drop,buy,"Sector-adjusted drop -6.77% (stock -6.89%, XLY -0.12%)",15.41,15.15,win,pending,6.99,-8.81,12,
 2026-12-08,LYFT,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",15.41,15.15,win,pending,6.99,-8.81,12,
 2026-12-22,CLF,rel_strength,buy,"New 20-day high (+2.5% above prev, 1.3x vol)",12.92,13.0,win,pending,5.0,-0.31,2,
+2026-12-24,UUUU,earnings_drift,buy,"Post-catalyst drift: catalyst gap +5.7%, day-2 move +3.1%",6.75,6.2,win,win,8.63,0,1,1
