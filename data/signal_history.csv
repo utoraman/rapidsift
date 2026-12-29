@@ -4690,3 +4690,7 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-22,U,sector_drop,buy,"Sector-adjusted drop -5.73% (stock -4.86%, XLC +0.87%)",51.5,52.0,win,pending,3.17,-2.94,4,
 2026-12-22,IONQ,adjusted_drop,buy,"Market-adjusted drop -9.36% (stock -9.74%, market -0.38%)",32.7,32.26,win,pending,-0.81,-10.32,4,
 2026-12-18,RUN,rel_strength,buy,"New 20-day high (+6.0% above prev, 1.8x vol)",8.13,8.21,win,pending,4.93,-6.09,6,
+2026-12-15,NIO,adjusted_drop,buy,"Market-adjusted drop -5.25% (stock -6.52%, market -1.27%)",2.58,2.55,win,win,-0.78,-2.35,3,4
+2026-12-15,JOBY,adjusted_drop,buy,"Market-adjusted drop -5.85% (stock -7.12%, market -1.27%)",3.39,3.41,win,win,0.0,-6.16,3,3
+2026-12-15,JOBY,sector_drop,buy,"Sector-adjusted drop -5.30% (stock -7.12%, XLI -1.83%)",3.39,3.41,win,win,0.0,-6.16,3,3
+2026-12-15,JOBY,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",3.39,3.41,win,win,0.0,-6.16,3,3
