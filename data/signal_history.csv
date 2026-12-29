@@ -4684,3 +4684,9 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-11,CIFR,sector_drop,buy,"Sector-adjusted drop -8.54% (stock -10.30%, BITO -1.76%)",6.62,6.53,win,win,11.49,-9.95,1,4
 2026-12-11,CIFR,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",6.62,6.53,win,win,11.49,-9.95,1,4
 2026-12-09,CCL,macd,buy,MACD bullish crossover (above SMA20),29.8,29.41,win,pending,1.73,-4.69,7,
+2026-12-28,MRNA,adjusted_drop,buy,"Market-adjusted drop -6.17% (stock -6.39%, market -0.22%)",234.82,235.01,win,pending,6.82,-0.43,1,
+2026-12-28,MRNA,sector_drop,buy,"Sector-adjusted drop -6.32% (stock -6.39%, XLV -0.07%)",234.82,235.01,win,pending,6.82,-0.43,1,
+2026-12-28,MRNA,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",234.82,235.01,win,pending,6.82,-0.43,1,
+2026-12-22,U,sector_drop,buy,"Sector-adjusted drop -5.73% (stock -4.86%, XLC +0.87%)",51.5,52.0,win,pending,3.17,-2.94,4,
+2026-12-22,IONQ,adjusted_drop,buy,"Market-adjusted drop -9.36% (stock -9.74%, market -0.38%)",32.7,32.26,win,pending,-0.81,-10.32,4,
+2026-12-18,RUN,rel_strength,buy,"New 20-day high (+6.0% above prev, 1.8x vol)",8.13,8.21,win,pending,4.93,-6.09,6,
