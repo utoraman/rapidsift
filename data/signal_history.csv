@@ -4694,3 +4694,9 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-15,JOBY,adjusted_drop,buy,"Market-adjusted drop -5.85% (stock -7.12%, market -1.27%)",3.39,3.41,win,win,0.0,-6.16,3,3
 2026-12-15,JOBY,sector_drop,buy,"Sector-adjusted drop -5.30% (stock -7.12%, XLI -1.83%)",3.39,3.41,win,win,0.0,-6.16,3,3
 2026-12-15,JOBY,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",3.39,3.41,win,win,0.0,-6.16,3,3
+2026-12-22,MRNA,macd,buy,MACD bullish crossover (above SMA20),249.31,248.43,win,pending,4.56,-8.12,5,
+2026-12-22,ABT,macd,buy,MACD bullish crossover (above SMA20),105.98,106.8,win,pending,3.94,-0.29,5,
+2026-12-18,PANW,rel_strength,buy,"New 20-day high (+4.6% above prev, 1.7x vol)",487.45,499.5,win,pending,4.49,-4.05,7,
+2026-12-17,DOCU,adjusted_drop,buy,"Market-adjusted drop -6.49% (stock -3.19%, market +3.30%)",78.32,78.49,win,pending,4.41,-0.29,8,
+2026-12-17,DOCU,sector_drop,buy,"Sector-adjusted drop -8.90% (stock -3.19%, XLK +5.71%)",78.32,78.49,win,pending,4.41,-0.29,8,
+2026-12-17,DOCU,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",78.32,78.49,win,pending,4.41,-0.29,8,
