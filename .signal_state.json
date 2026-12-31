@@ -1,13 +1,15 @@
 {
   "last_signals": [
-    "MU_macd_2026-12-30",
-    "IONQ_gap_and_go_2026-12-30",
-    "CPNG_macd_2026-12-30",
-    "PINS_macd_2026-12-30",
-    "LUNR_macd_2026-12-30",
-    "ABT_rel_strength_2026-12-30",
-    "HUT_macd_2026-12-30"
+    "RGTI_macd_2026-12-29",
+    "IONQ_volume_spike_2026-12-29",
+    "IONQ_gap_and_go_2026-12-29",
+    "NVO_macd_2026-12-29",
+    "WMT_macd_2026-12-29",
+    "ET_volume_spike_2026-12-29",
+    "KO_macd_2026-12-29",
+    "MRNA_macd_2026-12-29",
+    "GILD_macd_2026-12-29"
   ],
-  "last_run": "2026-12-31T00:12:42.383139",
+  "last_run": "2026-12-31T01:10:36.480659",
   "last_brief_date": "2026-12-31"
 }
