@@ -4700,3 +4700,4 @@ date,ticker,type,direction,detail,price,entry_price,result_5,result_10,current_p
 2026-12-17,DOCU,adjusted_drop,buy,"Market-adjusted drop -6.49% (stock -3.19%, market +3.30%)",78.32,78.49,win,pending,4.41,-0.29,8,
 2026-12-17,DOCU,sector_drop,buy,"Sector-adjusted drop -8.90% (stock -3.19%, XLK +5.71%)",78.32,78.49,win,pending,4.41,-0.29,8,
 2026-12-17,DOCU,confluence,buy,"Confluence (2 strong signals): adjusted_drop, sector_drop",78.32,78.49,win,pending,4.41,-0.29,8,
+2026-12-29,IONQ,gap_and_go,buy,Gap up +8.2% on 2.1x volume,32.05,33.05,win,pending,-1.44,-4.84,2,
